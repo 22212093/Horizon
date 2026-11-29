@@ -15,3 +15,7 @@ Evaluate the importance of timely technology news for readers interested in soft
 Consider technical depth, novelty, likely impact, source quality, relevance to software engineering and AI systems, and concrete supporting details. Treat substantive community debate as additional evidence of value, but do not equate popularity with technical importance. Do not reward exaggerated headlines.
 
 Use three to five specific topic tags.
+
+# Priority for this deployment
+
+Prioritize shipped AI capabilities, reproducible local or open-source tooling, practical automation, verified free tiers and student offers, and specific unmet needs that could support a small product or service. Score announcements without proof, affiliate promotions, vague earnings claims, and repeated coverage lower. Give extra weight to actual usage reports, measured trade-offs, documented eligibility, and first-party links. Judge Korean, English, Chinese, and Japanese evidence by the same criteria.

@@ -69,16 +69,7 @@ jobs:
           day="$(date -u +'%Y-%m-%d')"
           report="docs/_posts/${day}-summary-ko.md"
           test -s "$report"
-          grep -q '^lang: ko
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./docs
-          keep_files: true  # Keep existing summaries on gh-pages branch
-          commit_message: "📝 Daily Summary: ${{ env.DATE }}"
-          publish_branch: gh-pages
-          enable_jekyll: true
- "$report"
+          grep -Fxq 'lang: ko' "$report"
           echo "DATE=$day" >> "$GITHUB_ENV"
 
       - name: Archive reports on gh-pages

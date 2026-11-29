@@ -48,6 +48,17 @@ def _pangu(text: str) -> str:
 
 
 LABELS = {
+    "ko": {
+        "header": "Horizon 일일 브리핑",
+        "source": "원문",
+        "background": "배경",
+        "discussion": "토론",
+        "references": "참고 링크",
+        "tags": "태그",
+        "selected_items": "수집한 {total}건 중 {selected}건을 선정했습니다.",
+        "empty_analyzed": "수집한 {total}건 중 선정 기준을 충족한 항목이 없습니다.",
+        "empty_body": "오늘 브리핑에 포함할 주요 소식이 없습니다.",
+    },
     "en": {
         "header": "Horizon Daily",
         "source": "Source",
